@@ -1107,5 +1107,134 @@
     "inicio": "Ir al inicio",
     "blog": "Ver el blog",
     "servicios": "Nuestros servicios"
+  },
+  "campanaRenta": {
+    "titulo": "Campaña de la renta 2026",
+    "chip": "Renta 2026",
+    "reservar": "Reservar mi renta",
+    "cerrar": "Cerrar",
+    "dias": "{n, plural, =0 {menos de un día} one {# día} other {# días}}",
+    "hoy": "Hoy",
+    "en": "En {dias}",
+    "whatsapp": "Pregúntanos por WhatsApp",
+    "whatsappTexto": "Hola, quiero preparar mi renta 2026.",
+    "hitos": {
+      "cierre": {
+        "etiqueta": "31 dic 2026",
+        "titulo": "Cierre del ejercicio",
+        "desc": "Último día para materializar pérdidas. Los saldos de ese día cuentan para el 721 y Patrimonio.",
+        "quien": "Tú"
+      },
+      "datos": {
+        "etiqueta": "Enero 2027",
+        "titulo": "Hacienda recibe tus datos",
+        "desc": "Los exchanges con sede en España envían tus saldos y operaciones (modelos 172 y 173).",
+        "quien": "Exchanges"
+      },
+      "fin721": {
+        "etiqueta": "31 mar 2027",
+        "titulo": "Fin del modelo 721",
+        "desc": "Si tus criptomonedas fuera de España superaban 50.000 €.",
+        "quien": "Tú, si superas el umbral"
+      },
+      "apertura": {
+        "etiqueta": "Abril 2027",
+        "titulo": "Abre la renta 2026",
+        "desc": "Modelo 100 y, si procede, Patrimonio (714).",
+        "quien": "Tú"
+      },
+      "fin": {
+        "etiqueta": "30 jun 2027",
+        "titulo": "Cierra la campaña",
+        "desc": "Último día para presentar. Con domiciliación, unos días antes.",
+        "quien": "Tú"
+      }
+    },
+    "fases": {
+      "cierre": {
+        "cinta": "Quedan <b>{dias}</b> para cerrar el año",
+        "titulo": "Tu renta 2026 se decide antes del 31 de diciembre",
+        "sub": "La campaña abre en abril, pero lo que pagues depende de lo que hagas antes de fin de año. Y en enero los exchanges españoles envían tus operaciones a Hacienda.",
+        "accion": "Reservar mi renta 2026",
+        "promesa": "Cuéntanos tu operativa y antes del 31 de diciembre te decimos si te conviene materializar alguna pérdida. En enero empezamos con tu año ya cerrado.",
+        "mensajes": [
+          "Antes del 31, mira qué pérdidas te conviene materializar",
+          "Reserva hoy tu renta 2026",
+          "Diagnóstico gratuito y sin compromiso",
+          "Precio cerrado antes de empezar",
+          "Tus cifras cripto, listas antes de que abra la campaña",
+          "La renta completa, no solo la parte cripto",
+          "Respuesta en 24–48 h laborables",
+          "Pregúntanos por WhatsApp"
+        ]
+      },
+      "enero": {
+        "cinta": "Quedan <b>{dias}</b> para el modelo 721",
+        "titulo": "Este mes Hacienda recibe tus operaciones de 2026",
+        "sub": "Los exchanges con sede en España envían en enero tus saldos y operaciones del año. Prepara ahora tus cifras para que cuadren con las suyas y llega a abril con todo hecho.",
+        "accion": "Preparar mi renta 2026",
+        "promesa": "Te damos plazo y precio cerrado en 24–48 h laborables. Tus cifras cripto, listas antes de que abra la campaña.",
+        "mensajes": [
+          "Este mes Hacienda recibe tus operaciones: que tus cifras cuadren",
+          "Reserva hoy tu renta 2026",
+          "Diagnóstico gratuito y sin compromiso",
+          "Precio cerrado antes de empezar",
+          "Tus cifras cripto, listas antes de que abra la campaña",
+          "La renta completa, no solo la parte cripto",
+          "Respuesta en 24–48 h laborables",
+          "Pregúntanos por WhatsApp"
+        ]
+      },
+      "datos": {
+        "cinta": "Quedan <b>{dias}</b> para el modelo 721",
+        "titulo": "Hacienda ya tiene tus operaciones de 2026",
+        "sub": "En enero, los exchanges con sede en España enviaron tus saldos y operaciones. Prepara ahora tus cifras para que cuadren con las suyas y llega a abril con todo hecho.",
+        "accion": "Preparar mi renta 2026",
+        "promesa": "Te damos plazo y precio cerrado en 24–48 h laborables. Tus cifras cripto, listas antes de que abra la campaña.",
+        "mensajes": [
+          "Hacienda ya tiene tus operaciones: que tus cifras cuadren",
+          "Reserva hoy tu renta 2026",
+          "Diagnóstico gratuito y sin compromiso",
+          "Precio cerrado antes de empezar",
+          "Tus cifras cripto, listas antes de que abra la campaña",
+          "La renta completa, no solo la parte cripto",
+          "Respuesta en 24–48 h laborables",
+          "Pregúntanos por WhatsApp"
+        ]
+      },
+      "antes": {
+        "cinta": "La campaña abre en <b>{dias}</b>",
+        "titulo": "Hacienda ya tiene tus operaciones de 2026",
+        "sub": "En enero, los exchanges con sede en España enviaron tus saldos y operaciones. Prepara ahora tus cifras para que cuadren con las suyas y empieza la campaña con todo hecho.",
+        "accion": "Preparar mi renta 2026",
+        "promesa": "Te damos plazo y precio cerrado en 24–48 h laborables. Tus cifras cripto, listas antes de que abra la campaña.",
+        "mensajes": [
+          "Hacienda ya tiene tus operaciones: que tus cifras cuadren",
+          "Reserva hoy tu renta 2026",
+          "Diagnóstico gratuito y sin compromiso",
+          "Precio cerrado antes de empezar",
+          "Tus cifras cripto, listas antes de que abra la campaña",
+          "La renta completa, no solo la parte cripto",
+          "Respuesta en 24–48 h laborables",
+          "Pregúntanos por WhatsApp"
+        ]
+      },
+      "campana": {
+        "cinta": "Campaña abierta · quedan <b>{dias}</b>",
+        "titulo": "Ya puedes presentar la renta 2026",
+        "sub": "Quedan {dias} para el 30 de junio. Cuanto antes nos pases tus datos, más margen tenemos para revisarlos a mano.",
+        "accion": "Presentar mi renta 2026",
+        "promesa": "La presentamos por ti y completa: cripto, trabajo, inmuebles y deducciones.",
+        "mensajes": [
+          "Te la presentamos nosotros",
+          "Reserva hoy tu renta 2026",
+          "Diagnóstico gratuito y sin compromiso",
+          "Precio cerrado antes de empezar",
+          "La renta completa, no solo la parte cripto",
+          "Respuesta en 24–48 h laborables",
+          "Pregúntanos por WhatsApp"
+        ]
+      }
+    }
   }
 }

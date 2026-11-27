@@ -1107,5 +1107,134 @@
     "inicio": "Anar a l’inici",
     "blog": "Veure el blog",
     "servicios": "Els nostres serveis"
+  },
+  "campanaRenta": {
+    "titulo": "Campanya de la renda 2026",
+    "chip": "Renda 2026",
+    "reservar": "Reservar la meva renda",
+    "cerrar": "Tancar",
+    "dias": "{n, plural, =0 {menys d’un dia} one {# dia} other {# dies}}",
+    "hoy": "Avui",
+    "en": "D’aquí a {dias}",
+    "whatsapp": "Pregunta’ns per WhatsApp",
+    "whatsappTexto": "Hola, vull preparar la meva renda 2026.",
+    "hitos": {
+      "cierre": {
+        "etiqueta": "31 des. 2026",
+        "titulo": "Tancament de l’exercici",
+        "desc": "Últim dia per materialitzar pèrdues. Els saldos d’aquell dia compten per al 721 i el Patrimoni.",
+        "quien": "Tu"
+      },
+      "datos": {
+        "etiqueta": "Gener 2027",
+        "titulo": "Hisenda rep les teves dades",
+        "desc": "Els exchanges amb seu a Espanya envien els teus saldos i operacions (models 172 i 173).",
+        "quien": "Exchanges"
+      },
+      "fin721": {
+        "etiqueta": "31 març 2027",
+        "titulo": "Fi del model 721",
+        "desc": "Si les teves criptomonedes fora d’Espanya superaven els 50.000 €.",
+        "quien": "Tu, si superes el llindar"
+      },
+      "apertura": {
+        "etiqueta": "Abril 2027",
+        "titulo": "Obre la renda 2026",
+        "desc": "Model 100 i, si escau, Patrimoni (714).",
+        "quien": "Tu"
+      },
+      "fin": {
+        "etiqueta": "30 juny 2027",
+        "titulo": "Tanca la campanya",
+        "desc": "Últim dia per presentar. Amb domiciliació, uns dies abans.",
+        "quien": "Tu"
+      }
+    },
+    "fases": {
+      "cierre": {
+        "cinta": "Queden <b>{dias}</b> per tancar l’any",
+        "titulo": "La teva renda 2026 es decideix abans del 31 de desembre",
+        "sub": "La campanya obre a l’abril, però el que pagaràs depèn del que facis abans de final d’any. I al gener els exchanges espanyols envien les teves operacions a Hisenda.",
+        "accion": "Reservar la meva renda 2026",
+        "promesa": "Explica’ns la teva operativa i abans del 31 de desembre et diem si et convé materialitzar alguna pèrdua. Al gener comencem amb el teu any ja tancat.",
+        "mensajes": [
+          "Abans del 31, mira quines pèrdues et convé materialitzar",
+          "Reserva avui la teva renda 2026",
+          "Diagnòstic gratuït i sense compromís",
+          "Preu tancat abans de començar",
+          "Les teves xifres cripto, a punt abans que obri la campanya",
+          "La renda completa, no només la part cripto",
+          "Resposta en 24–48 h laborables",
+          "Pregunta’ns per WhatsApp"
+        ]
+      },
+      "enero": {
+        "cinta": "Queden <b>{dias}</b> per al model 721",
+        "titulo": "Aquest mes Hisenda rep les teves operacions de 2026",
+        "sub": "Els exchanges amb seu a Espanya envien al gener els teus saldos i operacions de l’any. Prepara ara les teves xifres perquè quadrin amb les seves i arriba a l’abril amb tot fet.",
+        "accion": "Preparar la meva renda 2026",
+        "promesa": "Et donem termini i preu tancat en 24–48 h laborables. Les teves xifres cripto, a punt abans que obri la campanya.",
+        "mensajes": [
+          "Aquest mes Hisenda rep les teves operacions: que les teves xifres quadrin",
+          "Reserva avui la teva renda 2026",
+          "Diagnòstic gratuït i sense compromís",
+          "Preu tancat abans de començar",
+          "Les teves xifres cripto, a punt abans que obri la campanya",
+          "La renda completa, no només la part cripto",
+          "Resposta en 24–48 h laborables",
+          "Pregunta’ns per WhatsApp"
+        ]
+      },
+      "datos": {
+        "cinta": "Queden <b>{dias}</b> per al model 721",
+        "titulo": "Hisenda ja té les teves operacions de 2026",
+        "sub": "Al gener, els exchanges amb seu a Espanya van enviar els teus saldos i operacions. Prepara ara les teves xifres perquè quadrin amb les seves i arriba a l’abril amb tot fet.",
+        "accion": "Preparar la meva renda 2026",
+        "promesa": "Et donem termini i preu tancat en 24–48 h laborables. Les teves xifres cripto, a punt abans que obri la campanya.",
+        "mensajes": [
+          "Hisenda ja té les teves operacions: que les teves xifres quadrin",
+          "Reserva avui la teva renda 2026",
+          "Diagnòstic gratuït i sense compromís",
+          "Preu tancat abans de començar",
+          "Les teves xifres cripto, a punt abans que obri la campanya",
+          "La renda completa, no només la part cripto",
+          "Resposta en 24–48 h laborables",
+          "Pregunta’ns per WhatsApp"
+        ]
+      },
+      "antes": {
+        "cinta": "La campanya obre d’aquí a <b>{dias}</b>",
+        "titulo": "Hisenda ja té les teves operacions de 2026",
+        "sub": "Al gener, els exchanges amb seu a Espanya van enviar els teus saldos i operacions. Prepara ara les teves xifres perquè quadrin amb les seves i comença la campanya amb tot fet.",
+        "accion": "Preparar la meva renda 2026",
+        "promesa": "Et donem termini i preu tancat en 24–48 h laborables. Les teves xifres cripto, a punt abans que obri la campanya.",
+        "mensajes": [
+          "Hisenda ja té les teves operacions: que les teves xifres quadrin",
+          "Reserva avui la teva renda 2026",
+          "Diagnòstic gratuït i sense compromís",
+          "Preu tancat abans de començar",
+          "Les teves xifres cripto, a punt abans que obri la campanya",
+          "La renda completa, no només la part cripto",
+          "Resposta en 24–48 h laborables",
+          "Pregunta’ns per WhatsApp"
+        ]
+      },
+      "campana": {
+        "cinta": "Campanya oberta · queden <b>{dias}</b>",
+        "titulo": "Ja pots presentar la renda 2026",
+        "sub": "Queden {dias} fins al 30 de juny. Com més aviat ens passis les dades, més marge tenim per revisar-les a mà.",
+        "accion": "Presentar la meva renda 2026",
+        "promesa": "La presentem per tu i completa: cripto, treball, immobles i deduccions.",
+        "mensajes": [
+          "Te la presentem nosaltres",
+          "Reserva avui la teva renda 2026",
+          "Diagnòstic gratuït i sense compromís",
+          "Preu tancat abans de començar",
+          "La renda completa, no només la part cripto",
+          "Resposta en 24–48 h laborables",
+          "Pregunta’ns per WhatsApp"
+        ]
+      }
+    }
   }
 }

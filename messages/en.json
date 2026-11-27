@@ -1107,5 +1107,134 @@
     "inicio": "Go to the home page",
     "blog": "Read the blog",
     "servicios": "Our services"
+  },
+  "campanaRenta": {
+    "titulo": "2026 tax return campaign",
+    "chip": "Renta 2026",
+    "reservar": "Book my tax return",
+    "cerrar": "Close",
+    "dias": "{n, plural, =0 {less than a day} one {# day} other {# days}}",
+    "hoy": "Today",
+    "en": "In {dias}",
+    "whatsapp": "Ask us on WhatsApp",
+    "whatsappTexto": "Hi, I’d like to prepare my 2026 tax return.",
+    "hitos": {
+      "cierre": {
+        "etiqueta": "31 Dec 2026",
+        "titulo": "End of the tax year",
+        "desc": "Last day to realise losses. Your balances on that day count for Form 721 and Wealth Tax.",
+        "quien": "You"
+      },
+      "datos": {
+        "etiqueta": "January 2027",
+        "titulo": "The Tax Agency gets your data",
+        "desc": "Exchanges based in Spain send your balances and transactions (Forms 172 and 173).",
+        "quien": "Exchanges"
+      },
+      "fin721": {
+        "etiqueta": "31 Mar 2027",
+        "titulo": "Form 721 deadline",
+        "desc": "If your crypto held outside Spain was worth over €50,000.",
+        "quien": "You, if over the threshold"
+      },
+      "apertura": {
+        "etiqueta": "April 2027",
+        "titulo": "The 2026 campaign opens",
+        "desc": "Form 100 and, where applicable, Wealth Tax (Form 714).",
+        "quien": "You"
+      },
+      "fin": {
+        "etiqueta": "30 Jun 2027",
+        "titulo": "The campaign closes",
+        "desc": "Last day to file. With direct debit, a few days earlier.",
+        "quien": "You"
+      }
+    },
+    "fases": {
+      "cierre": {
+        "cinta": "<b>{dias}</b> left until the year closes",
+        "titulo": "Your 2026 tax return is decided before 31 December",
+        "sub": "The campaign opens in April, but what you pay depends on what you do before the year ends. And in January, Spanish exchanges send your transactions to the Tax Agency.",
+        "accion": "Book my 2026 tax return",
+        "promesa": "Tell us how you trade and, before 31 December, we’ll tell you whether it makes sense to realise any losses. In January we start with your year already closed.",
+        "mensajes": [
+          "Before 31 December, check which losses it pays to realise",
+          "Book your 2026 tax return today",
+          "Free, no-commitment diagnosis",
+          "Fixed price before we start",
+          "Your crypto figures, ready before the campaign opens",
+          "Your complete return, not just the crypto part",
+          "Reply within 24–48 working hours",
+          "Ask us on WhatsApp"
+        ]
+      },
+      "enero": {
+        "cinta": "<b>{dias}</b> left for Form 721",
+        "titulo": "This month the Tax Agency receives your 2026 transactions",
+        "sub": "Exchanges based in Spain send your balances and transactions for the year in January. Get your figures ready now so they match theirs, and reach April with everything done.",
+        "accion": "Prepare my 2026 tax return",
+        "promesa": "We give you a timeline and a fixed price within 24–48 working hours. Your crypto figures, ready before the campaign opens.",
+        "mensajes": [
+          "This month the Tax Agency gets your transactions: make your figures match",
+          "Book your 2026 tax return today",
+          "Free, no-commitment diagnosis",
+          "Fixed price before we start",
+          "Your crypto figures, ready before the campaign opens",
+          "Your complete return, not just the crypto part",
+          "Reply within 24–48 working hours",
+          "Ask us on WhatsApp"
+        ]
+      },
+      "datos": {
+        "cinta": "<b>{dias}</b> left for Form 721",
+        "titulo": "The Tax Agency already has your 2026 transactions",
+        "sub": "In January, exchanges based in Spain sent your balances and transactions. Get your figures ready now so they match theirs, and reach April with everything done.",
+        "accion": "Prepare my 2026 tax return",
+        "promesa": "We give you a timeline and a fixed price within 24–48 working hours. Your crypto figures, ready before the campaign opens.",
+        "mensajes": [
+          "The Tax Agency already has your transactions: make your figures match",
+          "Book your 2026 tax return today",
+          "Free, no-commitment diagnosis",
+          "Fixed price before we start",
+          "Your crypto figures, ready before the campaign opens",
+          "Your complete return, not just the crypto part",
+          "Reply within 24–48 working hours",
+          "Ask us on WhatsApp"
+        ]
+      },
+      "antes": {
+        "cinta": "The campaign opens in <b>{dias}</b>",
+        "titulo": "The Tax Agency already has your 2026 transactions",
+        "sub": "In January, exchanges based in Spain sent your balances and transactions. Get your figures ready now so they match theirs, and start the campaign with everything done.",
+        "accion": "Prepare my 2026 tax return",
+        "promesa": "We give you a timeline and a fixed price within 24–48 working hours. Your crypto figures, ready before the campaign opens.",
+        "mensajes": [
+          "The Tax Agency already has your transactions: make your figures match",
+          "Book your 2026 tax return today",
+          "Free, no-commitment diagnosis",
+          "Fixed price before we start",
+          "Your crypto figures, ready before the campaign opens",
+          "Your complete return, not just the crypto part",
+          "Reply within 24–48 working hours",
+          "Ask us on WhatsApp"
+        ]
+      },
+      "campana": {
+        "cinta": "Campaign open · <b>{dias}</b> left",
+        "titulo": "You can now file your 2026 tax return",
+        "sub": "{dias} left until 30 June. The sooner you send us your data, the more time we have to review it by hand.",
+        "accion": "File my 2026 tax return",
+        "promesa": "We file it for you, complete: crypto, employment, property and deductions.",
+        "mensajes": [
+          "We file it for you",
+          "Book your 2026 tax return today",
+          "Free, no-commitment diagnosis",
+          "Fixed price before we start",
+          "Your complete return, not just the crypto part",
+          "Reply within 24–48 working hours",
+          "Ask us on WhatsApp"
+        ]
+      }
+    }
   }
 }

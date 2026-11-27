@@ -21,11 +21,16 @@ const config: Config = {
     extend: {
       // Flujo de datos en la figura del método: los guiones avanzan hacia el símbolo.
       // Se repite cada 8 unidades de pathLength (dasharray 2 6), sin salto.
+      // Cinta de la campaña de la renta: el carril lleva el contenido dos veces
+      // y avanza la mitad de su ancho, así que vuelve al principio sin salto.
+      // La duración la fija el componente según el ancho del texto.
       keyframes: {
         flujo: { to: { strokeDashoffset: "-8" } },
+        cinta: { to: { transform: "translateX(-50%)" } },
       },
       animation: {
         flujo: "flujo 1.2s linear infinite",
+        cinta: "cinta var(--duracion-cinta, 60s) linear infinite",
       },
       colors: {
         // ---- Colores de marca (§10) ----

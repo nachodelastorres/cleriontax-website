@@ -6,6 +6,7 @@ import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import CookieConsentWrapper from "@/components/cookies/CookieConsentWrapper";
+import AvisoRenta from "@/components/campana/AvisoRenta";
 import { generateOrganizationSchema, generateWebSiteSchema } from "@/lib/schemas";
 import { SITE_URL, LOCALES, type Locale } from "@/lib/site";
 import "../globals.css";
@@ -98,6 +99,7 @@ export default async function LocaleLayout({
    */
   const messages = {
     blog: todos.blog,
+    campanaRenta: todos.campanaRenta,
     common: todos.common,
     diagnostico: todos.diagnostico,
     finalCTA: todos.finalCTA,
@@ -146,7 +148,9 @@ export default async function LocaleLayout({
           <Navbar />
           <main className="min-h-screen">{children}</main>
           <Footer />
-          <CookieConsentWrapper />
+          <CookieConsentWrapper>
+            <AvisoRenta />
+          </CookieConsentWrapper>
         </NextIntlClientProvider>
       </body>
     </html>

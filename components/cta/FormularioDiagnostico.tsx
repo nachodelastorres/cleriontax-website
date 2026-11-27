@@ -17,6 +17,7 @@ import Select from "@/components/ui/Select";
 import Textarea from "@/components/ui/Textarea";
 import Button from "@/components/ui/Button";
 import ChipEstado from "@/components/brand/ChipEstado";
+import { ORIGENES_RENTA } from "@/lib/campanaRenta";
 
 /**
  * Diagnóstico de operativa — la acción principal de las páginas de situación.
@@ -45,6 +46,15 @@ interface FormularioDiagnosticoProps {
 const TELEFONO = "+34663482301";
 const TELEFONO_VISIBLE = "+34 663 482 301";
 const CORREO = "info@cleriontax.com";
+
+/**
+ * Si se llega desde la campaña de la renta (`?origen=renta-2026-aviso` o
+ * `-cinta`), se añade al origen del lead para saber qué pieza lo trajo.
+ */
+function conOrigenDeCampana(situacion: string): string {
+  const origen = ORIGENES_RENTA[new URLSearchParams(window.location.search).get("origen") ?? ""];
+  return [situacion, origen].filter(Boolean).join(" · ");
+}
 
 export default function FormularioDiagnostico({
   situacion = "",
@@ -78,7 +88,7 @@ export default function FormularioDiagnostico({
       cuerpo.append("email", datos.email);
       cuerpo.append("phone", datos.phone);
       cuerpo.append("message", datos.message ?? "");
-      cuerpo.append("situacion", situacion);
+      cuerpo.append("situacion", conOrigenDeCampana(situacion));
       cuerpo.append("volumen", datos.volumen);
       cuerpo.append("plataformas", datos.plataformas);
       cuerpo.append("ejercicios", datos.ejercicios);

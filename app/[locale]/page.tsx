@@ -1,5 +1,6 @@
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import HeroInicio from "@/components/inicio/HeroInicio";
+import CintaRenta from "@/components/campana/CintaRenta";
 import ElijeTuCaso from "@/components/inicio/ElijeTuCaso";
 import Perfiles from "@/components/inicio/Perfiles";
 import Tarifas from "@/components/precios/Tarifas";
@@ -11,6 +12,7 @@ import BloqueAccion from "@/components/cta/BloqueAccion";
 import { generateBreadcrumbSchema, generateWebPageSchema } from "@/lib/schemas";
 import { SITE_URL, getAlternates, canonicalFor, type Locale } from "@/lib/site";
 import { metaPagina, recortar } from "@/lib/seo";
+import { hoyEnEspana } from "@/lib/campanaRenta";
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -68,6 +70,7 @@ export default async function Home({ params }: Props) {
       />
 
       <HeroInicio locale={locale} />
+      <CintaRenta hoyInicial={hoyEnEspana()} />
       <ElijeTuCaso locale={locale} />
       <Perfiles locale={locale} />
       <MetodoDiagrama locale={locale} />
