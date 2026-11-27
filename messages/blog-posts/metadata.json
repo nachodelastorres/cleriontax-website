@@ -1,6 +1,120 @@
 {
   "posts": [
     {
+      "id": "estafa-criptomonedas-desgravar-perdida-renta",
+      "slugTranslations": {
+        "es": "estafa-criptomonedas-desgravar-perdida-renta",
+        "en": "crypto-scam-loss-tax-return-spain",
+        "ca": "estafa-criptomonedes-desgravar-perdua-renda"
+      },
+      "author": {
+        "name": "Equipo Cleriontax",
+        "role": "Expertos en Fiscalidad Crypto y Análisis de Datos",
+        "avatar": "/images/team/cleriontax-team.jpg"
+      },
+      "publishedAt": "2026-11-26T09:00:00Z",
+      "readingTime": 9,
+      "category": "Fiscalidad e Inversión",
+      "tags": [
+        "Estafas Cripto",
+        "Pérdidas Patrimoniales",
+        "Compensación Pérdidas",
+        "Arrastre Pérdidas",
+        "Pruebas Fiscales",
+        "Documentación Fiscal",
+        "Declaración Renta",
+        "IRPF"
+      ],
+      "image": {
+        "url": "/images/illustrations/blog/perdida-criptomonedas-compensacion-declaracion-renta-tributacion.webp",
+        "alt": "Qué hacer en la renta si te han estafado con criptomonedas: cuándo se declara la pérdida y qué rebaja",
+        "width": 1200,
+        "height": 630
+      },
+      "seo": {
+        "metaTitle": "Estafa con criptomonedas: ¿se puede desgravar en la renta?",
+        "metaDescription": "Si te han estafado con criptomonedas, la pérdida puede rebajar tu renta, pero depende de si se sabe quién fue. Cuándo se declara, qué rebaja y qué guardar.",
+        "keywords": [
+          "estafa criptomonedas renta",
+          "desgravar estafa criptomonedas",
+          "pérdida por estafa hacienda",
+          "me han estafado con criptomonedas",
+          "declarar estafa criptomonedas",
+          "pérdida patrimonial estafa"
+        ],
+        "ogImage": "/images/illustrations/blog/perdida-criptomonedas-compensacion-declaracion-renta-tributacion.webp",
+        "ogImageAlt": "Qué hacer en la renta si te han estafado con criptomonedas: cuándo se declara la pérdida y qué rebaja",
+        "ogImageWidth": 1200,
+        "ogImageHeight": 630
+      },
+      "featured": false,
+      "layoutType": "magazine",
+      "cluster": "fiscalidad-criptomonedas",
+      "relatedPosts": [
+        "tengo-que-declarar-perdidas-criptomonedas",
+        "perdidas-criptomonedas-compensar-declaracion",
+        "coste-adquisicion-criptomonedas-sin-datos"
+      ],
+      "aiOptimized": true
+    },
+    {
+      "id": "tengo-que-declarar-perdidas-criptomonedas",
+      "slugTranslations": {
+        "es": "tengo-que-declarar-perdidas-criptomonedas",
+        "en": "do-i-have-to-declare-crypto-losses-spain",
+        "ca": "he-de-declarar-perdues-criptomonedes"
+      },
+      "author": {
+        "name": "Equipo Cleriontax",
+        "role": "Expertos en Fiscalidad Crypto y Análisis de Datos",
+        "avatar": "/images/team/cleriontax-team.jpg"
+      },
+      "publishedAt": "2026-11-19T09:00:00Z",
+      "readingTime": 9,
+      "category": "Fiscalidad e Inversión",
+      "tags": [
+        "Pérdidas Patrimoniales",
+        "Compensación Pérdidas",
+        "Arrastre Pérdidas",
+        "Obligaciones Fiscales",
+        "Declaración Renta",
+        "Base del Ahorro",
+        "Minusvalías Crypto",
+        "Tax Loss Harvesting"
+      ],
+      "image": {
+        "url": "/images/illustrations/blog/declaracion-renta-criptomonedas.webp",
+        "alt": "Cuándo hay que declarar las pérdidas de criptomonedas en la renta y cuánto te ahorras al compensarlas",
+        "width": 1200,
+        "height": 630
+      },
+      "seo": {
+        "metaTitle": "¿Tengo que declarar mis pérdidas en criptomonedas?",
+        "metaDescription": "Si vendiste o cambiaste criptomonedas con pérdidas, casi siempre estás obligado a declarar. Cuándo obliga, cuánto ahorras y qué hacer si no las declaraste.",
+        "keywords": [
+          "tengo que declarar pérdidas criptomonedas",
+          "declarar pérdidas criptomonedas",
+          "hay que declarar las pérdidas de criptomonedas",
+          "pérdidas criptomonedas renta",
+          "obligación declarar criptomonedas pérdidas",
+          "compensar pérdidas criptomonedas"
+        ],
+        "ogImage": "/images/illustrations/blog/declaracion-renta-criptomonedas.webp",
+        "ogImageAlt": "Cuándo hay que declarar las pérdidas de criptomonedas en la renta y cuánto te ahorras al compensarlas",
+        "ogImageWidth": 1200,
+        "ogImageHeight": 630
+      },
+      "featured": false,
+      "layoutType": "magazine",
+      "cluster": "fiscalidad-criptomonedas",
+      "relatedPosts": [
+        "perdidas-criptomonedas-compensar-declaracion",
+        "coste-adquisicion-criptomonedas-sin-datos",
+        "guia-completa-declaracion-fiscal-criptomonedas-2025"
+      ],
+      "aiOptimized": true
+    },
+    {
       "id": "coste-adquisicion-criptomonedas-sin-datos",
       "slugTranslations": {
         "es": "coste-adquisicion-criptomonedas-sin-datos",
