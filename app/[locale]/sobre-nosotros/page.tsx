@@ -207,8 +207,9 @@ export default async function SobreNosotrosPage({ params }: Props) {
                 <article key={p.id} className="grid items-center gap-8 md:grid-cols-2 md:gap-14">
                   <div className={`relative aspect-square w-40 overflow-hidden bg-azul md:aspect-[4/5] md:w-auto ${derecha ? "md:order-2" : ""}`}>
                     {src ? (
+                      // Anclada arriba: en móvil el hueco es cuadrado y el recorte cae por abajo, no en la cabeza.
                       // eslint-disable-next-line @next/next/no-img-element
-                      <img src={src} alt={p.nombre} className="absolute inset-0 h-full w-full object-cover" />
+                      <img src={src} alt={p.nombre} className="absolute inset-0 h-full w-full object-cover object-top" />
                     ) : (
                       // Marcador hasta que llegue la foto: la inicial, enorme.
                       <span
